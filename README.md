@@ -162,10 +162,10 @@ Falco (K3s) ─────┘
 - 🌍 World of Hackers: [worldofhackers.io](https://worldofhackers.io)
 - 🎵 Zyntherix Music: [zyntherixmusic.com](https://zyntherixmusic.com)
 - 🎙️ DarkHours FM: [darkhoursfm.com](https://darkhoursfm.com)
-- 🔗 Scavvy Link Shortener: [go.scavenger.pro](https://go.scavenger.pro)
-- 💬 The Quote Codex: [wisdom.scavenger.pro](https://wisdom.scavenger.pro)
+- 🔗 Scavvy Link Shortener: [go.scavenger.pro](https://short.scavenger.pro)
+- 💬 The Quote Codex: [wisdom.scavenger.pro](https://codex.scavenger.pro)
 - 📖 Scavenger Stories: [stories.scavenger.pro](https://stories.scavenger.pro)
-- 👤 About Me: [about.scavenger.pro](https://about.scavenger.pro)
+- 👤 About Me: [about.scavenger.pro](https://scavenger.pro)
 
 ---
 
