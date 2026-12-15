@@ -18,7 +18,7 @@ A multi-node homelab running 80+ self-hosted services across dedicated machines,
 | HP ProDesk 600 G4 Mini | Samba AD domain controller (Debian 13) + Gatekeeper |
 | Synology DS923+ | NAS: backups, storage, vDSM |
 | vDSM (on DS923+) | Monitoring & AI stack: Uptime Kuma, Ntopng, VoidWatch Bot, Hermes Agent |
-| UGREEN DXP2800 | NAS: media, hardware transcoding (Jellyfin), Hotline alert hub |
+| UGREEN DXP2800 | NAS: media, hardware transcoding (Jellyfin), Hotline alert hub, Vigil, Mainline |
 | ThinkStation P510 (Proxmox) | Virtualization + local AI (Luna on Ollama, 100 GB RAM) |
 | Dell OptiPlex | Proxmox Backup Server |
 | Raspberry Pi | DNS & DHCP: AdGuard Home (dual instance) |
@@ -66,11 +66,11 @@ Self-hosted apps I designed and built for my day-to-day work and my lab. They ru
 | **🗄️ RBP Vault** | Encrypted file-sharing portal for client work. Per-client folders, upload request links, and Telegram notifications when uploads arrive | Google Drive / Dropbox | ✅ Live |
 | **📥 Pipeline** | Multi-brand forms inbox (requests, submissions, inquiries) with themed public forms per brand, file uploads, and layered spam protection: honeypot, signed form timers, rate limits, and Cloudflare Turnstile | Tally / hosted form builders | ✅ Live |
 | **📅 Dateline** | Booking app for consultations: event types, weekly availability, busy-time sync from external calendars (ICS), calendar invites, video-call rooms, reminders, and guest reschedule/cancel links | Calendly | 🛠️ Rolling out |
+| **📡 Vigil** | Uptime monitor running on separate hardware from the services it watches. HTTP, ping/TCP, DNS, and SSL-expiry checks with Telegram and email alerts | Uptime Kuma | ✅ Running |
+| **🌿 Mainline** | Self-hosted Git server, my own GitHub: repositories over HTTPS with personal access tokens, import from GitHub, and syncing back to GitHub only when a project goes public | GitHub / Forgejo | ✅ Deployed |
+| **🎫 Frontline** | Helpdesk/ticket system: queue and detail views, reply locking so two agents don't answer the same ticket, rich-text replies, and large log uploads | Hosted helpdesks | 🧪 Testing |
 
 **On the roadmap:**
-- 🌿 **In-house Git server**: my own GitHub for all projects, syncing to GitHub only when needed
-- 📡 **Uptime monitor**: Go replacement for Uptime Kuma, joining Argus and Gatekeeper
-- 🎫 **Frontline**: helpdesk/ticket system with queue views, reply locking, and large log uploads
 - 🧪 **Runtime security sensor**: a Falco-style detection engine written from scratch in Go
 
 ---
@@ -140,7 +140,7 @@ Falco (K3s) ─────┘
 
 ## 🎯 Currently Working On
 
-- 🌿 Building an in-house Git server in Go
+- 🎫 Frontline: customer portal, auto-close rules, and ticket history
 - 🪟 Hybrid Windows/Linux Active Directory: joining Windows 11 clients and rolling out Group Policy
 - 👁️ Argus: macOS agent
 - 📜 Certifications (below)
